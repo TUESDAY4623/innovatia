@@ -95,3 +95,24 @@ This is a college event project. Feel free to fork and adapt it for your own eve
 ---
 
 *Built with ❤️ for college event management.*
+
+---
+
+## ⚡ Zero-Setup Mode (No MongoDB required)
+
+If `MONGODB_URI` is **not** set, the server falls back to an **in-memory store** so you can run and demo the dashboard immediately:
+
+```bash
+npm install
+npm start          # → http://localhost:5000
+```
+
+Data resets on restart. Set `MONGODB_URI` in a `.env` file to use MongoDB (data persists).
+
+## ✅ Tests
+
+```bash
+npm test
+```
+
+Runs the API test suite (health, create, duplicate, validation, update, delete, static fallback) against the in-memory store.
